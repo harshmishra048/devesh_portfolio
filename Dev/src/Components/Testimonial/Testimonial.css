@@ -1,0 +1,239 @@
+/* ===============================
+   SECTION
+=================================*/
+.testimonial-section {
+  padding: 80px 5%;
+  background-color: #1F2125;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* ===============================
+   HEADER
+=================================*/
+.testimonial-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.testimonial-header span {
+  color: #ff014f;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.testimonial-header h2 {
+  font-size: 42px;
+  margin-top: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ===============================
+   CONTAINER
+=================================*/
+.testimonial-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===============================
+   LEFT CARD
+=================================*/
+.testimonial-left {
+  background-color: #181B20;
+  border-radius: 20px;
+  padding: 20px;
+  width: 320px;
+  flex-shrink: 0;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  transition: 0.4s ease;
+}
+
+.testimonial-left img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.left-content h3 {
+  margin: 5px 0;
+}
+
+/* ===============================
+   RIGHT CARD
+=================================*/
+.testimonial-right {
+  background: #181B20;
+  border-radius: 20px;
+  padding: 40px;
+  flex: 1;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  transition: 0.4s ease;
+  min-width: 0;
+}
+
+.testimonial-right h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.date {
+  color: #9ca3af;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.stars {
+  color: #ffb400;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.review {
+  line-height: 1.7;
+  color: #d1d5db;
+}
+
+/* ===============================
+   ARROWS
+=================================*/
+.arrow-buttons {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+}
+
+.arrow-buttons button {
+  margin-left: 10px;
+  background: #181B20;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.arrow-buttons button:hover {
+  background: #ff014f;
+}
+
+/* =========================================
+   ✅ LARGE LAPTOP (1200px ↓)
+=========================================*/
+@media (max-width: 1200px) {
+
+  .testimonial-section {
+    padding: 70px 6%;
+  }
+
+  .testimonial-header h2 {
+    font-size: 38px;
+  }
+}
+
+/* =========================================
+   ✅ TABLET (1024px ↓)
+=========================================*/
+@media (max-width: 1024px) {
+
+  .testimonial-container {
+    gap: 30px;
+  }
+
+  .testimonial-left {
+    width: 280px;
+  }
+
+  .testimonial-right {
+    padding: 30px;
+  }
+}
+
+/* =========================================
+   ✅ MOBILE (900px ↓)
+=========================================*/
+@media (max-width: 900px) {
+
+  .testimonial-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .testimonial-left,
+  .testimonial-right {
+    width: 100%;
+  }
+
+  .testimonial-left img {
+    height: 220px;
+  }
+}
+
+/* =========================================
+   ✅ SMALL MOBILE (600px ↓)
+=========================================*/
+@media (max-width: 600px) {
+
+  .testimonial-section {
+    padding: 60px 20px;
+  }
+
+  .testimonial-header {
+    margin-bottom: 40px;
+  }
+
+  .testimonial-header h2 {
+    font-size: 30px;
+  }
+
+  .testimonial-right {
+    padding: 25px 20px;
+  }
+
+  .testimonial-right h3 {
+    font-size: 18px;
+  }
+
+  .review {
+    font-size: 14px;
+  }
+
+  .arrow-buttons {
+    position: static;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+  }
+}
+
+/* =========================================
+   ✅ EXTRA SMALL DEVICES (420px ↓)
+=========================================*/
+@media (max-width: 420px) {
+
+  .testimonial-header span {
+    font-size: 11px;
+  }
+
+  .testimonial-header h2 {
+    font-size: 26px;
+  }
+
+  .testimonial-left img {
+    height: 200px;
+  }
+
+  .stars {
+    font-size: 16px;
+  }
+}

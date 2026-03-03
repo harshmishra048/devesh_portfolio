@@ -1,0 +1,148 @@
+/* ===============================
+   HERO WRAPPER
+=================================*/
+.hero-wrapper {
+  width: 100%;
+}
+
+/* ===============================
+   IMAGE CARD
+=================================*/
+.img-bg {
+  width: 95%;
+  height: 380px;
+  background-color: #212428;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: -2px -3px 20px rgba(173, 173, 173, 0.24);
+  overflow: hidden;
+}
+
+/* image scaling */
+.img-bg img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* =========================================
+   ✅ LARGE LAPTOP (1400px ↓)
+=========================================*/
+@media (max-width: 1400px) {
+
+  .first h1 {
+    font-size: 3.2rem; /* slightly fluid */
+  }
+
+  .first h2 {
+    font-size: 2.6rem;
+  }
+}
+
+/* =========================================
+   ✅ TABLET (1024px ↓)
+=========================================*/
+@media (max-width: 1024px) {
+
+  .first {
+    padding-left: 30px !important;
+    padding-top: 80px !important;
+  }
+
+  .second {
+    padding-right: 20px !important;
+  }
+
+  .first h1 {
+    font-size: 2.8rem;
+  }
+
+  .first h2 {
+    font-size: 2.2rem;
+  }
+
+  .first p {
+    width: 95% !important;
+  }
+
+  .img-bg {
+    height: 320px;
+  }
+}
+
+/* =========================================
+   ✅ MOBILE (768px ↓)
+   (Clean professional stacking)
+=========================================*/
+@media (max-width: 768px) {
+
+  /* stack layout */
+  .flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .first {
+    flex: unset !important;
+    width: 100%;
+    padding: 70px 20px 20px 20px !important;
+  }
+
+  .second {
+    flex: unset !important;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px !important;
+  }
+
+  .first h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+  }
+
+  .first h2 {
+    font-size: 1.9rem;
+  }
+
+  .first p {
+    width: 100% !important;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .img-bg {
+    width: 85%;
+    height: 300px;
+  }
+}
+
+/* =========================================
+   ✅ SMALL MOBILE (480px ↓)
+=========================================*/
+@media (max-width: 480px) {
+
+  .first {
+    padding-top: 60px !important;
+  }
+
+  .first h1 {
+    font-size: 1.9rem;
+  }
+
+  .first h2 {
+    font-size: 1.6rem;
+  }
+
+  .first p {
+    font-size: 14px;
+  }
+
+  .img-bg {
+    width: 92%;
+    height: 260px;
+  }
+}

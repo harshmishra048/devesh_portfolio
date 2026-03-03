@@ -1,0 +1,139 @@
+/* =====================================
+   PORTFOLIO SECTION
+===================================== */
+
+#work {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* hide scrollbar cleanly (all browsers) */
+#work ::-webkit-scrollbar {
+  display: none;
+}
+
+/* =====================================
+   SLIDER TRACK IMPROVEMENTS
+===================================== */
+
+#work .flex[style] {
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 10px;
+}
+
+/* each card snaps nicely */
+#work .flex[style] > div {
+  scroll-snap-align: start;
+}
+
+/* =====================================
+   CARD POLISH (NO DESIGN CHANGE)
+===================================== */
+
+#work .group {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+#work .group:hover {
+  box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+}
+
+/* =====================================
+   ✅ LARGE LAPTOP (1400px ↓)
+===================================== */
+@media (max-width: 1400px) {
+
+  #work .px-16 {
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
+}
+
+/* =====================================
+   ✅ TABLET (1024px ↓)
+===================================== */
+@media (max-width: 1024px) {
+
+  #work {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  /* reduce rail side spacing */
+  #work .px-16 {
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+  }
+
+  /* smoother swipe feel */
+  #work .flex[style] {
+    gap: 28px !important;
+  }
+
+  /* arrows smaller */
+  #work button {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 20px !important;
+  }
+}
+
+/* =====================================
+   ✅ MOBILE (768px ↓)
+===================================== */
+@media (max-width: 768px) {
+
+  /* better title scaling */
+  #work h2 {
+    font-size: 2.2rem !important;
+  }
+
+  #work p {
+    padding: 0 20px;
+  }
+
+  /* edge-to-edge scrolling feel */
+  #work .px-16 {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
+  #work .flex[style] {
+    gap: 20px !important;
+  }
+
+  /* arrows less intrusive */
+  #work button {
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 18px !important;
+    backdrop-filter: blur(6px);
+  }
+}
+
+/* =====================================
+   ✅ SMALL MOBILE (480px ↓)
+===================================== */
+@media (max-width: 480px) {
+
+  #work {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  #work h2 {
+    font-size: 1.9rem !important;
+  }
+
+  /* almost full-width cards */
+  #work .flex[style] > div {
+    width: 78vw !important;
+    max-width: 300px;
+  }
+
+  /* hide arrows (mobile swipe UX is better) */
+  #work button {
+    display: none;
+  }
+}
